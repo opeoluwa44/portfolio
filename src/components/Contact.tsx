@@ -56,7 +56,7 @@ export default function Contact() {
     },
     {
       name: "GITHUB",
-      url: "  https://github.com/opeoluwa44",
+      url: "https://github.com/opeoluwa44",
       icon: ArrowUpRight,
     },
     {

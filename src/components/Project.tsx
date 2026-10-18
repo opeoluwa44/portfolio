@@ -10,6 +10,7 @@ import Luxury from "@/assets/luxPortrait.png";
 import HealthPilot from "@/assets/HealthPilot.png";
 import SpendWise from "@/assets/spend-wise.png";
 import Securely from "@/assets/password-generator.png";
+import TicTacSlam from "@/assets/tictacslam.png";
 
 interface ProjectProps {
   id: string;
@@ -218,6 +219,55 @@ export default function Project() {
         "Gained practical experience integrating AI-powered functionality into a modern React application while improving my understanding of conversational UI design, responsive interfaces, state management, and building user-focused digital experiences.",
 
       image: HealthPilot,
+      type: "web",
+    },
+    {
+      id: "07",
+      title: "TicTacSlam - Multiplayer Tic-Tac-Toe Game",
+      tech: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Framer Motion",
+      ],
+      url: "https://github.com/opeoluwa44/tic-tac-slam",
+
+      description:
+        "A feature-rich Tic-Tac-Toe gaming platform with real-time online multiplayer, persistent matches, computer opponents, and competitive leaderboards.",
+
+      fullDescription:
+        "TicTacSlam is a modern Tic-Tac-Toe gaming platform that transforms a classic game into an interactive, connected experience. Players can compete online, play locally, challenge a computer opponent, and progress through rounds and matches. Powered by Supabase, the platform supports real-time gameplay and match persistence, while its leaderboard adds a competitive dimension. Built as an installable Progressive Web App (PWA), TicTacSlam brings accessible, cross-device gaming into a single experience.",
+
+      problem:
+        "Many simple browser-based games offer limited ways to play, with little support for real-time competition, persistent match progress, or different playing modes. I wanted to create a more complete gaming experience that combines the simplicity of Tic-Tac-Toe with online multiplayer, local play, and competitive features.",
+
+      solution:
+        "I built TicTacSlam as a multi-mode gaming platform with online multiplayer, local gameplay, and a computer opponent. Supabase powers its online game experience and persistent match data, while the rounds-and-matches system and leaderboard give players more ways to engage. I also made the application installable as a PWA, bringing the convenience of an app-like experience to the web.",
+
+      role: "Sole Developer",
+
+      features: [
+        "Real-time online multiplayer",
+        "Live game board synchronization",
+        "Local gameplay",
+        "Computer opponent",
+        "Round-based and multi-match gameplay",
+        "Persistent match data",
+        "Competitive leaderboard",
+        "Installable Progressive Web App (PWA)",
+        "Responsive user interface",
+        "Animated interactions",
+      ],
+
+      challenges:
+        "One of the key challenges was bringing multiple gameplay modes together while maintaining a consistent experience. Online multiplayer required synchronized board updates and reliable match-state handling, while match persistence added another layer of complexity. I also worked on integrating rounds, matches, local play, and computer-controlled opponents into a cohesive gaming experience.",
+
+      learned:
+        "Deepened my experience building full-stack interactive applications, integrating Supabase for real-time functionality and data persistence, managing complex game states, and designing multiple gameplay modes. I also strengthened my understanding of Progressive Web Apps, responsive UI development, and creating engaging user experiences.",
+
+      image: TicTacSlam,
       type: "web",
     },
   ];
